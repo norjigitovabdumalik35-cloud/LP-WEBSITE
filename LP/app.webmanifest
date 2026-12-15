@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "LP · MED-AKSON",
+  "short_name": "LP",
+  "lang": "uz-Latn",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen","standalone"],
+  "theme_color": "#08775b",
+  "background_color": "#f5f8f8",
+  "icons": [
+    {"src":"assets/images/app-icon.svg","type":"image/svg+xml","sizes":"any","purpose":"any maskable"}
+  ]
+}

@@ -1,0 +1,58 @@
+.lp-costs,
+.lp-lines,
+.lp-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  min-width: 0;
+}
+.lp-lines:empty {
+  display: none;
+}
+.lp-costs .pk-pair {
+  align-items: end;
+}
+.lp-item {
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: #f7faf8;
+}
+.lp-costs .pk-confirm,
+.lp-receipt-lines {
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+}
+.lp-receipt-lines > small {
+  margin: 5px 0 10px;
+}
+.lp-receipt-lines > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  padding: 11px 0;
+  border-top: 1px solid var(--line);
+}
+.lp-receipt-lines > div:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.lp-receipt-lines b {
+  text-align: right;
+  color: var(--deep);
+}
+#pk-receipt,
+#pk-receipt .pk-facts dd,
+.lp-costs,
+.pk-doc .pk-company {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 425px) {
+  .lp-receipt-lines > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+  }
+  .lp-receipt-lines b {
+    text-align: left;
+  }
+}

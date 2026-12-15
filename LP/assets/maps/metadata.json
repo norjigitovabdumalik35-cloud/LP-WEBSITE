@@ -1,0 +1,21 @@
+{
+  "asset": "termez.svg",
+  "bounds": {
+    "west": 67.19,
+    "south": 37.195,
+    "east": 67.355,
+    "north": 37.264
+  },
+  "width": 2000,
+  "height": 1050,
+  "projection": "linear latitude/longitude. x=2000*(longitude-67.19)/0.165 and y=1050*(37.264-latitude)/0.069",
+  "source": "https://tiles.openfreemap.org/planet/20261122_124456_pt/{z}/{x}/{y}.pbf",
+  "zoom": 13,
+  "attribution": "OpenFreeMap © OpenMapTiles · © OpenStreetMap contributors",
+  "links": [
+    "https://openfreemap.org/",
+    "https://openmaptiles.org/",
+    "https://www.openstreetmap.org/copyright"
+  ],
+  "license": "OpenStreetMap database ODbL. Use map attribution visibly."
+}

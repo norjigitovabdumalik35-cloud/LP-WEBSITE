@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="uz-Latn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content" />
+    <meta name="theme-color" content="#08775b" />
+    <meta
+      name="description"
+      content="LP — poliuretanli qirqimlarni korxonalardan bepul olib ketish uchun ariza va reyslarni boshqarish."
+    />
+    <title>LP · MED-AKSON</title>
+    <link rel="icon" href="assets/images/logo.png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/maps.css" />
+    <link rel="stylesheet" href="css/pickups.css" />
+    <link rel="stylesheet" href="css/portal.css" />
+    <link rel="stylesheet" href="css/billing.css" />
+    <link rel="stylesheet" href="css/wizard.css" />
+    <link rel="manifest" href="app.webmanifest" />
+    <link rel="apple-touch-icon" href="assets/images/logo.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body>
+    <div class="loadbar" hidden></div>
+    <div id="shell">
+      <div class="boot">
+        <img width="80" src="assets/images/logo.png" alt="LP" decoding="async" />
+        <p>Yuklanmoqda…</p>
+      </div>
+    </div>
+    <dialog id="dialog" aria-labelledby="modalTitle">
+      <div class="dialog-head">
+        <h2 id="modalTitle"></h2>
+        <button type="button" id="closeModal" aria-label="Yopish"></button>
+      </div>
+      <div id="modalBody"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <noscript>Sayt ishlashi uchun brauzerda JavaScript yoqilgan bo‘lishi kerak.</noscript>
+  </body>
+</html>
